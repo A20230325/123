@@ -1,4 +1,4 @@
-# 我的网站
+# 我的视觉网站
 # AstroPaper 📄
 
 ![AstroPaper](public/default-og.jpg)
